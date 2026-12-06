@@ -1,0 +1,20 @@
+[project]
+name = "python-file-mcp"
+version = "0.1.0"
+description = "Beginner-friendly local file read/write MCP server (sandbox only)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  # Pin <2 so tutorials can keep using FastMCP (renamed in mcp 2.x).
+  "mcp[cli]>=1.2,<2",
+]
+
+[project.scripts]
+file-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]

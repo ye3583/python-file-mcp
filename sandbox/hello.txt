@@ -1,0 +1,6 @@
+你好！这是 sandbox/ 里的示例文件。
+
+你可以让 MCP 工具：
+1. list_dir(".") 查看目录
+2. read_file("hello.txt") 读本文件
+3. write_file("notes/demo.txt", "内容") 写入新文件
